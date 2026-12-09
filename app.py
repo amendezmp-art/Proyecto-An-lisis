@@ -247,7 +247,7 @@ st.markdown(
 
             """
         )
-st.image("https://github.com/amendezmp-art/Proyecto-An-lisis/blob/main/hydro.png", caption="Hidroituango Colombia", width="stretch")
+st.image("https://github.com/amendezmp-art/Proyecto-An-lisis/raw/main/hydro.png?raw=true", caption="Hidroituango Colombia", width="stretch")
  
 st.markdown(
             f"""
@@ -260,4 +260,4 @@ st.markdown(
               """
         )
 
-st.image("https://github.com/amendezmp-art/Proyecto-An-lisis/blob/main/energy.png", caption="Energías amigables con el medio Ambiente", width="stretch")
+st.image("https://github.com/amendezmp-art/Proyecto-An-lisis/blob/main/energy.png?raw=true", caption="Energías amigables con el medio Ambiente", width="stretch")
