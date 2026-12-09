@@ -9,7 +9,7 @@ st.title('Análisis de la generación de energía en las plantas eléctricas del
 
 ARCHIVO_DATOS = "global_power_plant_database.csv"
 
-df = pd.read_csv('C:/Users/Alexa/Documents/UNIVERSIDAD/PROGRAMACIÓN ANALISIS DE DATOS/TAREA 3/global_power_plant_database.csv')
+df = pd.read_csv('https://github.com/amendezmp-art/Proyecto-An-lisis/blob/main/global_power_plant_database.csv')
 
 # 1. SIDEBAR: FILTROS
 
@@ -247,7 +247,7 @@ st.markdown(
 
             """
         )
-st.image(r"C:\Users\Alexa\Documents\UNIVERSIDAD\PROGRAMACIÓN ANALISIS DE DATOS\TAREA 4\hydro.png", caption="Hidroituango Colombia", width="stretch")
+st.image("https://github.com/amendezmp-art/Proyecto-An-lisis/blob/main/hydro.png", caption="Hidroituango Colombia", width="stretch")
  
 st.markdown(
             f"""
@@ -260,4 +260,4 @@ st.markdown(
               """
         )
 
-st.image(r"C:\Users\Alexa\Documents\UNIVERSIDAD\PROGRAMACIÓN ANALISIS DE DATOS\TAREA 4\energy.png", caption="Energías amigables con el medio Ambiente", width="stretch")
+st.image("https://github.com/amendezmp-art/Proyecto-An-lisis/blob/main/energy.png", caption="Energías amigables con el medio Ambiente", width="stretch")
