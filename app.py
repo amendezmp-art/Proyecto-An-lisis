@@ -158,7 +158,7 @@ st.markdown(
     """
     Se aplicó una **prueba t para muestras independientes
     (t de Welch)** para comparar la capacidad instalada (`capacity_mw`)
-    entre los dos países con mayor número de registros (`country`).
+    entre los tres países con mayor número de registros (`country`).
     """
 )
 
