@@ -9,7 +9,7 @@ st.title('Análisis de la generación de energía en las plantas eléctricas del
 
 ARCHIVO_DATOS = "global_power_plant_database.csv"
 
-df = pd.read_csv('https://github.com/amendezmp-art/Proyecto-An-lisis/blob/main/global_power_plant_database.csv')
+df = pd.read_csv('https://raw.githubusercontent.com/amendezmp-art/Proyecto-An-lisis/refs/heads/main/global_power_plant_database.csv')
 
 # 1. SIDEBAR: FILTROS
 
